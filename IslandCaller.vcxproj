@@ -112,6 +112,10 @@
     <None Include="icons\call.svg">
       <InkeysPluginContent>true</InkeysPluginContent>
     </None>
+    <!-- 插件图标（清单的 icon 字段指向它）：Inkeys 插件页显示。 -->
+    <None Include="icon.png">
+      <InkeysPluginContent>true</InkeysPluginContent>
+    </None>
     <!-- 按 GPL-3.0 分发时许可证文本随插件携带。 -->
     <None Include="LICENSE">
       <InkeysPluginContent>true</InkeysPluginContent>
