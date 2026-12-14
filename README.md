@@ -7,7 +7,7 @@
 - 插件 ID：`hickorytrail.islandcaller`
 - 作者：AlanCRL、HickoryTrail
 - 许可证：GPL-3.0（见 [LICENSE](LICENSE)）
-- 仓库：https://github.com/Alan-CRL/InkeysPlugin-IslandCaller
+- 仓库：https://github.com/InkeysPlugin/InkeysPlugin-IslandCaller
 
 ## 使用前提
 
